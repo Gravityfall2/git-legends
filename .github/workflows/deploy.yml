@@ -15,7 +15,7 @@ concurrency:
 env:
   STORAGE_PREFIX: stesgitpgit
   CLASS_NAME: "SRC2"
-  GROUP_NAME: "G4"
+  GROUP_NAME: "G6"
   TEAM_MEMBERS: "Pratali Vincent, Sainctavit Paul, Barry Oumar, Pilloy-Gomes Allen"
 
 jobs:
