@@ -14,7 +14,7 @@ concurrency:
 
 env:
   STORAGE_PREFIX: stesgitpgit
-  CLASS_NAME: "3SRC2"
+  CLASS_NAME: "SRC2"
   GROUP_NAME: "G4"
   TEAM_MEMBERS: "Pratali Vincent, Sainctavit Paul, Barry Oumar, Pilloy-Gomes Allen"
 
